@@ -30,12 +30,14 @@ messages = [
     HumanMessage(content="What is the weather in Tokyo?")
 ]
 
+# OR
+
 # 3.1 Create the messages in a different format
 
-messages = [
-    {"role": "system",    "content": "You are a helpful assistant. Do not answer weather questions."},
-    {"role": "user",      "content": "What is the weather in Tokyo?"},
-]
+# messages = [
+#     {"role": "system",    "content": "You are a helpful assistant. Do not answer weather questions."},
+#     {"role": "user",      "content": "What is the weather in Tokyo?"},
+# ]
 
 # 3. Create the agent, passing the model instance instead of a string
 
